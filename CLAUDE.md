@@ -28,6 +28,12 @@ A modular Streamlit financial dashboard for Brazilian assets (IBOV, PETR4, CSNA3
 
 **Data flow:** sidebar selection → `fetcher.py` (cached) → `metrics.py` → `charts/plotter.py` → Streamlit tabs.
 
+## GitHub Repository
+
+Repository: https://github.com/flaviocesarmarques/ProjetoClaudeCode
+
+Auto-sync is configured via `.claude/settings.json`: every time Claude writes or edits a file, a `PostToolUse` hook automatically runs `git add -A`, commits with message `auto-sync: update files`, and pushes to `origin/main`.
+
 ## Key Conventions
 
 - UI and variable labels are in Portuguese.

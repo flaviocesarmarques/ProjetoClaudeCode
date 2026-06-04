@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "git add -A; git diff --cached --quiet; if ($LASTEXITCODE -ne 0) { git commit -m 'auto-sync: update files' }; git push origin main 2>$null",
+            "statusMessage": "Sincronizando com GitHub...",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
